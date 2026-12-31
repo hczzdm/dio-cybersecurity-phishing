@@ -47,7 +47,16 @@ O SET é uma ferramenta de código aberto, desenvolvida
 para testes de segurança envolvendo engenharia social.
 
 Seu estudo permite compreender os riscos associados
-à manipulação humana e à exposição de credenciais.
+à manipulação humana e à exposição de credenciais. 
+
+## 🔬 Execução do laboratório
+
+O laboratório foi desenvolvido em ambiente virtualizado,
+utilizando Kali Linux, Oracle VirtualBox.
+
+A prática teve como objetivo compreender os fundamentos
+da engenharia social e o funcionamento do Social-Engineer
+Toolkit (SET).
 
 ## 📚 Referências
 
