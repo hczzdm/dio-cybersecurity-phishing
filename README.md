@@ -24,7 +24,30 @@ de prevenção contra o comprometimento de credenciais.
 |---|---|
 | Virtualização | Oracle VirtualBox |
 | Sistema convidado | Kali Linux |
-| Ferramenta estudada | Social-Engineer Toolkit (SET) |
+| Ferramenta estudada | Social-Engineer Toolkit (SET) | 
+
+## 🧠 Fundamentação teórica
+
+### Engenharia social
+
+Engenharia social é um conjunto de técnicas de manipulação
+psicológica que exploram fatores humanos, como confiança,
+curiosidade, medo e senso de urgência, para induzir pessoas
+a realizar ações que comprometam sua segurança.
+
+### Phishing
+
+Phishing é uma técnica de engenharia social que utiliza
+comunicações ou interfaces fraudulentas para induzir
+usuários a divulgar informações sensíveis.
+
+### Social-Engineer Toolkit (SET)
+
+O SET é uma ferramenta de código aberto, desenvolvida
+para testes de segurança envolvendo engenharia social.
+
+Seu estudo permite compreender os riscos associados
+à manipulação humana e à exposição de credenciais.
 
 ## 📚 Referências
 
