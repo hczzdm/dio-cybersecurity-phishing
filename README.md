@@ -56,7 +56,21 @@ utilizando Kali Linux, Oracle VirtualBox.
 
 A prática teve como objetivo compreender os fundamentos
 da engenharia social e o funcionamento do Social-Engineer
-Toolkit (SET).
+Toolkit (SET). 
+
+## 🛡️ Medidas de prevenção e mitigação
+
+Entre as principais medidas de proteção contra ataques
+de phishing, destacam-se:
+
+- Verificação da autenticidade de URLs e domínios.
+- Utilização de autenticação multifator (MFA),
+  preferencialmente resistente a phishing.
+- Utilização de gerenciadores de senhas.
+- Treinamento e conscientização dos usuários.
+- Implementação de filtros antiphishing.
+- Monitoramento de atividades suspeitas.
+- Utilização de senhas únicas para cada serviço.
 
 ## 📚 Referências
 
