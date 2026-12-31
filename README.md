@@ -56,7 +56,17 @@ utilizando Kali Linux, Oracle VirtualBox.
 
 A prática teve como objetivo compreender os fundamentos
 da engenharia social e o funcionamento do Social-Engineer
-Toolkit (SET). 
+Toolkit (SET).  
+
+### 📌 Cenário de estudo
+
+Para este estudo, será utilizado como referência visual
+o template de autenticação do Google (google.com).
+
+A escolha dessa interface se deve à sua ampla utilização
+e familiaridade entre os usuários, permitindo discutir
+como a confiança em marcas conhecidas pode ser explorada
+em ataques de engenharia social.
 
 ## 🛡️ Medidas de prevenção e mitigação
 
